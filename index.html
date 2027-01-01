@@ -1,32 +1,73 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <meta property="og:title" content="SnapChat + New Year Gift">
-<meta property="og:description" content="1 Month Snapchat + FREE">
-<meta property="og:image" content="https://abdulbasit0322.github.io/preview.jpg">
-<title>Paid Giveaway - abdulbasit03228</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdul Basit Giveaway</title>
 <style>
-body { font-family: Arial; text-align: center; background: #FFFC00; padding: 20px; }
-.box { background: white; border-radius: 20px; padding: 25px; max-width: 400px; margin: auto; }
-h1 { font-size: 28px; }
-.prize { background: black; color: white; padding: 10px; border-radius: 10px; }
-.btn { display: block; background: black; color: white; padding: 15px; margin: 12px 0; border-radius: 12px; text-decoration: none; font-weight: bold; font-size: 18px; }
-.insta { background: #E1306C; }
-.small { font-size: 12px; color: grey; }
+body{margin:0;background:#0b1a33;color:white;font-family:Arial;text-align:center}
+.page{display:none;padding:30px 20px;min-height:100vh}
+.page.active{display:block}
+.warning{background:red;color:white;padding:12px;font-weight:bold;font-size:18px}
+.box{background:white;color:black;border-radius:20px;padding:20px;margin:20px 0;text-align:left}
+button{background:#1e6cff;color:white;border:none;padding:15px 30px;font-size:18px;border-radius:30px;width:100%;font-weight:bold}
+h1{font-size:28px}
+.price{font-size:32px;font-weight:bold}
 </style>
 </head>
 <body>
+
+<div class="warning">⚠️ YE OFFICIAL SNAPCHAT HAI - YE SNAPCHAT KA GIVEAWAY HAI</div>
+
+<!-- PAGE 1 -->
+<div id="p1" class="page active">
+<h1>Snapchat Giveaway 🎁</h1>
+<p>New Year Gift - 1 Month FREE</p>
 <div class="box">
-<h1>🎁 PAID GIVEAWAY</h1>
-<p>By <b>@abdulbasit03228</b></p>
-<div class="prize">Prize: 1 Month Snapchat+</div>
-<p><b>Winner Announce: 2 / 2 / 2027</b></p>
-<p>Enter karne ke liye:</p>
-<p>1. Snapchat par Add Karo<br>2. Instagram par Follow Karo</p>
-<a class="btn" href="https://www.snapchat.com/add/abdulbasit03228">Snapchat Par Add Karo</a>
-<a class="btn insta" href="https://www.instagram.com/abdulbasit03228">Instagram Par Follow Karo</a>
-<p class="small">Ye giveaway Snapchat ki taraf se nahi hai, ye meri taraf se hai. Winner 2/2/2027 ko Instagram par announce hoga.</p>
+<p>✅ 1 Month FREE</p>
+<p>✅ No Password Needed</p>
+<p>✅ Fast Delivery</p>
+<p>✅ Date: 2 / 2 / 2027</p>
 </div>
+<button onclick="show('p2')">Next ➡️</button>
+</div>
+
+<!-- PAGE 2 -->
+<div id="p2" class="page">
+<h1>Choose Your Plan</h1>
+<div class="box">
+<p><b>1 Month Plan</b></p>
+<p class="price">$0.00 - FREE</p>
+<p>Save 100% with Giveaway Plan</p>
+</div>
+<button onclick="show('p3')">Subscribe ✅</button>
+<br><br>
+<button onclick="show('p1')" style="background:#555">Back</button>
+</div>
+
+<!-- PAGE 3 -->
+<div id="p3" class="page">
+<h1>🎉 Mubarak Ho!</h1>
+<p>Tum Giveaway me shamil ho gaye ho</p>
+<div class="box">
+<p>Ab neeche wale button par click karke apna naam bhejo</p>
+</div>
+<a href="https://www.snapchat.com/@abdulbasit03228" target="_blank"><button>Join on TikTok</button></a>
+<br><br>
+<a href="https://instagram.com/abdulbasit03228" target="_blank"><button style="background:#ff2d55">Join on Instagram</button></a>
+<audio id="mySound" loop>
+<source src="sound.mp3" type="audio/mpeg">
+</audio>
+</div>
+
+<script>
+function show(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  if(id=='p3'){
+    document.getElementById('mySound').play();
+  }
+  window.scrollTo(0,0);
+}
+</script>
 </body>
 </html>
