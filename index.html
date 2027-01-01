@@ -1,23 +1,614 @@
 <!DOCTYPE html>
-<html>
+
+<html lang="en">
+
 <head>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta property="og:title" content="SnapChat + New Year Gift">
-<meta property="og:description" content="1 Month Snapchat + FREE">
-<meta property="og:image" content="https://abdulbasit0322.github.io/preview.jpg">
-<title>Abdul Basit Giveaway</title>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Snapchat Plus</title>
+
 <style>
-body{margin:0;background:radial-gradient(circle at center, #ff0000 0%, #ffcc00 45%, #ffff00 70%, #000000 100%);color:white;font-family:Arial;text-align:center}
-.page{display:none;padding:30px 20px;min-height:100vh}
-.page.active{display:block}
-.warning{background:red;color:white;padding:12px;font-weight:bold;font-size:18px}
-.box{background:white;color:black;border-radius:20px;padding:20px;margin:20px 0;text-align:left}
-button{background:#1e6cff;color:white;border:none;padding:15px 30px;font-size:18px;border-radius:30px;width:100%;font-weight:bold}
-h1{font-size:28px}
-.price{font-size:32px;font-weight:bold}
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+body {
+
+    background: #000;
+
+    color: white;
+
+    font-family: Arial, sans-serif;
+
+}
+
+.page {
+
+    width: 100%;
+
+    max-width: 790px;
+
+    min-height: 100vh;
+
+    margin: auto;
+
+    padding: 25px 25px 40px;
+
+    background:
+
+      radial-gradient(ellipse at 50% 15%,
+
+      #302a0c 0%, #211e0d 45%, #100f09 100%);
+
+    overflow: hidden;
+
+}
+
+.back {
+
+    font-size: 38px;
+
+    color: #aaa;
+
+    margin-left: 10px;
+
+}
+
+.logo {
+
+    width: 160px;
+
+    height: 160px;
+
+    margin: 15px auto 25px;
+
+}
+
+.logo svg {
+
+    width: 100%;
+
+    height: 100%;
+
+    overflow: visible;
+
+}
+
+.heading {
+
+    text-align: center;
+
+    font-size: clamp(25px, 5vw, 44px);
+
+    font-weight: bold;
+
+    margin: 10px 0 48px;
+
+    color: #fff;
+
+    letter-spacing: 0.5px;
+
+}
+
+.servers {
+
+    display: inline-block;
+
+    background: #191919;
+
+    border: 2px solid #393939;
+
+    border-radius: 40px;
+
+    padding: 14px 23px;
+
+    font-size: 21px;
+
+    font-weight: bold;
+
+}
+
+.annual {
+
+    position: relative;
+
+    border: 3px solid #ffe500;
+
+    border-radius: 30px;
+
+    padding: 35px 28px;
+
+    background: rgba(40, 35, 19, 0.65);
+
+    margin-bottom: 25px;
+
+}
+
+.check {
+
+    position: absolute;
+
+    right: -8px;
+
+    top: -25px;
+
+    background: #ffeb00;
+
+    color: black;
+
+    width: 55px;
+
+    height: 55px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 32px;
+
+    font-weight: bold;
+
+}
+
+.annual-top {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+}
+
+.annual-top h2 {
+
+    font-size: 35px;
+
+}
+
+.best {
+
+    background: #ffe500;
+
+    color: black;
+
+    border-radius: 12px;
+
+    padding: 9px 14px;
+
+    font-weight: bold;
+
+    font-size: 16px;
+
+}
+
+.price {
+
+    font-size: 27px;
+
+    font-weight: bold;
+
+    white-space: nowrap;
+
+}
+
+.old {
+
+    color: #777;
+
+    text-decoration: line-through;
+
+    font-size: 22px;
+
+    font-weight: normal;
+
+}
+
+.features {
+
+    margin-top: 32px;
+
+    color: #ccc;
+
+    font-size: 21px;
+
+    line-height: 2.2;
+
+}
+
+.features span {
+
+    color: #ffe500;
+
+    font-weight: bold;
+
+    margin-right: 15px;
+
+}
+
+.total {
+
+    color: #888;
+
+    font-size: 20px;
+
+    margin-top: 14px;
+
+}
+
+.small-card {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 25px 22px;
+
+    border: 2px solid #403925;
+
+    border-radius: 27px;
+
+    background: rgba(40, 35, 19, 0.65);
+
+    margin-bottom: 25px;
+
+    gap: 10px;
+
+}
+
+.small-card h2 {
+
+    font-size: 37px;
+
+    font-weight: bold;
+
+    color: white;
+
+}
+
+.small-card .price {
+
+    font-size: 25px;
+
+}
+
+.action {
+
+    display: block;
+
+    width: 100%;
+
+    border: none;
+
+    border-radius: 70px;
+
+    background: #fff000;
+
+    color: black;
+
+    font-size: clamp(30px, 5vw, 48px);
+
+    font-weight: bold;
+
+    padding: 20px 10px;
+
+    margin: 35px 0 30px;
+
+    cursor: pointer;
+
+}
+
+.footer {
+
+    text-align: center;
+
+    color: #888;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+
+    padding: 0 8px;
+
+}
+
+.footer a {
+
+    color: #2196e8;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+}
+
+@media(max-width: 480px) {
+
+    .page {
+
+        padding: 25px 18px 35px;
+
+    }
+
+    .logo {
+
+        width: 145px;
+
+        height: 145px;
+
+    }
+
+    .annual {
+
+        padding: 30px 20px;
+
+    }
+
+    .annual-top h2 {
+
+        font-size: 29px;
+
+    }
+
+    .price {
+
+        font-size: 22px;
+
+    }
+
+    .features {
+
+        font-size: 17px;
+
+    }
+
+    .small-card h2 {
+
+        font-size: 30px;
+
+    }
+
+    .small-card .price {
+
+        font-size: 19px;
+
+    }
+
+}
+
 </style>
+
 </head>
+
 <body>
+
+<div class="page">
+
+    <div class="back">‹</div>
+
+    <!-- Snapchat Plus Logo -->
+
+    <div class="logo">
+
+    <svg viewBox="0 0 300 270"
+
+         xmlns="http://www.w3.org/2000/svg">
+
+    <defs>
+
+      <filter id="glow" x="-40%" y="-40%"
+
+              width="180%" height="180%">
+
+        <feGaussianBlur stdDeviation="4"
+
+                        result="blur"/>
+
+        <feMerge>
+
+          <feMergeNode in="blur"/>
+
+          <feMergeNode in="SourceGraphic"/>
+
+        </feMerge>
+
+      </filter>
+
+    </defs>
+
+    <g fill="none"
+
+       stroke="#ffe500"
+
+       stroke-width="7"
+
+       stroke-linecap="round"
+
+       stroke-linejoin="round"
+
+       filter="url(#glow)">
+
+      <path d="
+
+        M 143 40
+
+        C 115 30, 87 43, 75 66
+
+        C 63 88, 64 111, 64 132
+
+        C 51 129, 37 128, 32 139
+
+        C 28 150, 44 156, 54 159
+
+        C 54 181, 39 198, 20 208
+
+        C 9 214, 15 224, 32 228
+
+        L 55 233
+
+        C 61 248, 72 249, 87 248
+
+        C 104 246, 116 265, 143 266
+
+        C 165 267, 180 250, 198 249
+
+        C 215 249, 225 249, 231 234
+
+        L 255 229
+
+        C 274 225, 280 215, 265 207
+
+        C 246 197, 234 180, 234 158
+
+        C 247 155, 263 148, 257 138
+
+        C 252 129, 240 129, 228 133
+
+        L 228 115
+
+      "/>
+
+      <path d="M 228 8 V 77"/>
+
+      <path d="M 194 42 H 262"/>
+
+    </g>
+
+    </svg>
+
+    </div>
+
+    <div class="servers">● Servers</div>
+
+    <!-- Heading without black label -->
+
+    <div class="heading">
+
+        HUM SAB MUSALMAN HAI
+
+    </div>
+
+    <!-- Annual Plan -->
+
+    <div class="annual">
+
+        <div class="check">✓</div>
+
+        <div class="annual-top">
+
+            <h2>Annual</h2>
+
+            <div class="best">BEST VALUE</div>
+
+            <div class="price">
+
+                <span class="old">$49.99</span>
+
+                $0.00 / <small>mo</small>
+
+            </div>
+
+        </div>
+
+        <div class="features">
+
+            <div><span>✓</span> Access to all 40+ Snapchat+ features</div>
+
+            <div><span>✓</span> Save 40% when you pay upfront for the year</div>
+
+        </div>
+
+        <div class="total">
+
+            For a total of $0.00 per year
+
+        </div>
+
+    </div>
+
+    <!-- Namaz without label -->
+
+    <div class="small-card">
+
+        <h2>Namaz</h2>
+
+        <div class="price">
+
+            <span class="old">$6.99</span>
+
+            $0.00 / <small>mo</small>
+
+        </div>
+
+    </div>
+
+    <!-- Roza without label -->
+
+    <div class="small-card">
+
+        <h2>Roza</h2>
+
+        <div class="price">
+
+            <span class="old">$12.99</span>
+
+            $0.00 / <small>mo</small>
+
+        </div>
+
+    </div>
+
+    <button class="action"
+
+        onclick="alert('Tension khtm!')">
+
+        Tension khtm
+
+    </button>
+
+    <div class="footer">
+
+        Features can change at any time. Payment will be charged
+
+        to your Store account. Your subscription will auto-renew
+
+        at your selected interval until you cancel in App Store
+
+        settings. Amount of the charge may change with notice.
+
+        Cancel anytime. By tapping "Subscribe", you agree to
+
+        the <a href="#">Snapchat+ Subscription Terms</a>
+
+        and the auto-renewal.
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
 
 <!-- PAGE 1 -->
 <div id="p1" class="page active">
