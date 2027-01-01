@@ -1,3 +1,886 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Latest Snapchat+ Updates</title>
+
+<style>
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+}
+
+body {
+
+  background: #090805;
+
+  color: white;
+
+  font-family: Arial, sans-serif;
+
+}
+
+.page {
+
+  width: 100%;
+
+  max-width: 520px;
+
+  min-height: 100vh;
+
+  margin: auto;
+
+  background: #100e08;
+
+  position: relative;
+
+  padding-bottom: 105px;
+
+}
+
+/* Header */
+
+.header {
+
+  text-align: center;
+
+  padding: 25px 18px 15px;
+
+  background: radial-gradient(
+
+    ellipse at center,
+
+    #29230c 0%,
+
+    #100e08 75%
+
+  );
+
+}
+
+.logo {
+
+  width: 85px;
+
+  height: 85px;
+
+  margin: 0 auto 15px;
+
+  filter: drop-shadow(0 0 7px #ffe500);
+
+}
+
+.logo svg {
+
+  width: 100%;
+
+  height: 100%;
+
+}
+
+h1 {
+
+  font-size: 29px;
+
+  line-height: 1.15;
+
+  font-weight: 750;
+
+  margin-bottom: 23px;
+
+}
+
+.subtitle {
+
+  font-size: 15px;
+
+  color: #aaa69b;
+
+  margin-bottom: 25px;
+
+}
+
+.new-features {
+
+  font-size: 15px;
+
+  font-weight: bold;
+
+  margin-bottom: 27px;
+
+}
+
+/* Feature Cards */
+
+.features {
+
+  padding: 0 15px;
+
+}
+
+.feature {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 18px;
+
+  min-height: 95px;
+
+  padding: 17px 16px;
+
+  margin-bottom: 12px;
+
+  border: 1px solid #393322;
+
+  border-radius: 23px;
+
+  background: #211d12;
+
+  transition: border-color .2s;
+
+}
+
+.feature.updated {
+
+  border: 1.5px solid #e8cc24;
+
+}
+
+.icon {
+
+  width: 55px;
+
+  min-width: 55px;
+
+  text-align: center;
+
+  font-size: 30px;
+
+}
+
+.details {
+
+  flex: 1;
+
+  min-width: 0;
+
+}
+
+.name {
+
+  font-size: 19px;
+
+  color: #f7f5ef;
+
+  line-height: 1.4;
+
+  margin-bottom: 5px;
+
+}
+
+.description {
+
+  color: #aaa69b;
+
+  font-size: 15px;
+
+  line-height: 1.5;
+
+}
+
+.updated-label {
+
+  display: inline-block;
+
+  background: #ffe500;
+
+  color: black;
+
+  font-size: 11px;
+
+  font-weight: bold;
+
+  padding: 4px 9px;
+
+  border-radius: 7px;
+
+  margin-left: 5px;
+
+  vertical-align: middle;
+
+}
+
+.arrow {
+
+  color: #aaa69b;
+
+  font-size: 26px;
+
+}
+
+/* Floating Servers */
+
+.servers {
+
+  position: fixed;
+
+  z-index: 5;
+
+  left: max(10px, calc((100vw - 520px)/2 + 12px));
+
+  top: 30%;
+
+  background: #191919;
+
+  border: 1px solid #444;
+
+  padding: 10px 15px;
+
+  border-radius: 30px;
+
+  font-size: 13px;
+
+  font-weight: bold;
+
+  box-shadow: 0 3px 10px #0008;
+
+}
+
+.dot {
+
+  color: #aaa;
+
+  margin-right: 6px;
+
+}
+
+/* Fixed Next Button */
+
+.bottom {
+
+  position: fixed;
+
+  bottom: 0;
+
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  width: 100%;
+
+  max-width: 520px;
+
+  padding: 15px 15px 25px;
+
+  background: linear-gradient(
+
+    to bottom,
+
+    transparent,
+
+    #100e08 25%
+
+  );
+
+}
+
+.next {
+
+  width: 100%;
+
+  height: 65px;
+
+  background: #fff000;
+
+  color: #000;
+
+  border: none;
+
+  border-radius: 45px;
+
+  font-size: 26px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  box-shadow: 0 0 18px #ffe50020;
+
+}
+
+.next:active {
+
+  transform: scale(.98);
+
+}
+
+/* Responsive */
+
+@media(max-width: 360px) {
+
+  h1 {
+
+    font-size: 26px;
+
+  }
+
+  .feature {
+
+    gap: 12px;
+
+    padding: 14px 12px;
+
+  }
+
+  .name {
+
+    font-size: 17px;
+
+  }
+
+  .description {
+
+    font-size: 14px;
+
+  }
+
+  .icon {
+
+    width: 43px;
+
+    min-width: 43px;
+
+    font-size: 26px;
+
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="page">
+
+  <header class="header">
+
+    <!-- Snapchat Ghost Plus -->
+
+    <div class="logo">
+
+      <svg viewBox="0 0 300 270"
+
+           xmlns="http://www.w3.org/2000/svg">
+
+        <g fill="none"
+
+           stroke="#ffe500"
+
+           stroke-width="7"
+
+           stroke-linecap="round"
+
+           stroke-linejoin="round">
+
+          <path d="
+
+          M143 40
+
+          C115 30 87 43 75 66
+
+          C63 88 64 111 64 132
+
+          C51 129 37 128 32 139
+
+          C28 150 44 156 54 159
+
+          C54 181 39 198 20 208
+
+          C9 214 15 224 32 228
+
+          L55 233
+
+          C61 248 72 249 87 248
+
+          C104 246 116 265 143 266
+
+          C165 267 180 250 198 249
+
+          C215 249 225 249 231 234
+
+          L255 229
+
+          C274 225 280 215 265 207
+
+          C246 197 234 180 234 158
+
+          C247 155 263 148 257 138
+
+          C252 129 240 129 228 133
+
+          L228 115
+
+          "/>
+
+          <path d="M228 8 V77"/>
+
+          <path d="M194 42 H262"/>
+
+        </g>
+
+      </svg>
+
+    </div>
+
+    <h1>Latest Snapchat+<br>Updates</h1>
+
+    <p class="subtitle">
+
+      Exclusive, experimental, and pre-release features.
+
+    </p>
+
+    <p class="new-features">
+
+      2 new features added in the last 22 days.
+
+    </p>
+
+  </header>
+
+  <div class="features" id="featureList"></div>
+
+</div>
+
+<div class="servers">
+
+  <span class="dot">●</span> Servers
+
+</div>
+
+<div class="bottom">
+
+  <button class="next" onclick="nextPage()">Next</button>
+
+</div>
+
+<script>
+
+const features = [
+
+{
+
+ icon:"🃏",
+
+ name:"Custom App Themes",
+
+ desc:"Make Snapchat your own with on-trend themes and gorgeous colors.",
+
+ updated:true
+
+},
+
+{
+
+ icon:"🗺️",
+
+ name:"My Pet, Car, and Home",
+
+ desc:"Stand out on the Map with your own Bitmoji Pet, Car, and Home.",
+
+ updated:true
+
+},
+
+{
+
+ icon:"☁️",
+
+ name:"250GB of Memories Storage",
+
+ desc:"2.8GB of 5GB. Subscribe for more storage."
+
+},
+
+{
+
+ icon:"👻",
+
+ name:"Custom App Icon",
+
+ desc:"Exclusive access to custom Snapchat icons!",
+
+ arrow:true
+
+},
+
+{
+
+ icon:"GIF",
+
+ name:"Create Animated Stickers",
+
+ desc:"Turn your favorite video Snaps into gifs."
+
+},
+
+{
+
+ icon:"🏞️",
+
+ name:"Chat Wallpapers",
+
+ desc:"Change the wallpaper in Chats for both yourself and your friends.",
+
+ arrow:true
+
+},
+
+{
+
+ icon:"❤️‍🔥",
+
+ name:"Pin #1 Best Friend",
+
+ desc:"Pin one friend as your #1 BFF and get a special Friend Emoji if they pin you back.",
+
+ arrow:true
+
+},
+
+{
+
+ icon:"👀",
+
+ name:"Story Rewatch",
+
+ desc:"See how many of your friends replayed your content.",
+
+ arrow:true
+
+},
+
+{
+
+ icon:"✌️",
+
+ name:"Post View Emoji",
+
+ desc:"Add a little flair with a unique emoji for each friend to see after viewing your Snaps."
+
+},
+
+{
+
+ icon:"📱",
+
+ name:"Snap Modes",
+
+ desc:"Tap the Snap Modes tool after taking a Snap to customize how your Snaps are experienced by friends"
+
+},
+
+{
+
+ icon:"🟢",
+
+ name:"Comic Bitmoji",
+
+ desc:"Give your Bitmoji a unique comic book look."
+
+},
+
+{
+
+ icon:"🏙️",
+
+ name:"Bitmoji Backgrounds",
+
+ desc:"Exclusive backgrounds for your Bitmoji."
+
+},
+
+{
+
+ icon:"🟣",
+
+ name:"AI Creative Tools",
+
+ desc:"Create, edit, and enhance your Snaps with Generative AI."
+
+},
+
+{
+
+ icon:"⭐",
+
+ name:"Snapchat+ Badge",
+
+ desc:"Show off your status with a Snapchat+ exclusive badge.",
+
+ arrow:true
+
+},
+
+{
+
+ icon:"⌛",
+
+ name:"Custom Story Expiration",
+
+ desc:"Set Stories for 1 hour, 1 week, or anything in between."
+
+},
+
+{
+
+ icon:"🪐",
+
+ name:"Solar System",
+
+ desc:"See where you land in a Best Friend's orbit.",
+
+ arrow:true
+
+},
+
+{
+
+ icon:"🔊",
+
+ name:"Custom Notification Sounds",
+
+ desc:"Set custom notification sounds for your friends."
+
+},
+
+{
+
+ icon:"🧠",
+
+ name:"Upgrade My AI",
+
+ desc:"Access the most powerful AI models in My AI."
+
+},
+
+{
+
+ icon:"⭐",
+
+ name:"Priority Story Replies",
+
+ desc:"Boost your replies in Snap Stars' DMs to get noticed more easily.",
+
+ arrow:true
+
+},
+
+{
+
+ icon:"🚀",
+
+ name:"Story Boost",
+
+ desc:"Get more views on your Story."
+
+},
+
+{
+
+ icon:"🤖",
+
+ name:"Create a Bio for My AI",
+
+ desc:"To customize their personality."
+
+},
+
+{
+
+ icon:"🔄",
+
+ name:"Replay Again",
+
+ desc:"Replay Snaps a second time for an extra look."
+
+},
+
+{
+
+ icon:"🔥",
+
+ name:"Instant Snapstreaks",
+
+ desc:"Skip the wait — start your Streaks on day one."
+
+},
+
+{
+
+ icon:"📈",
+
+ name:"Snapscore Multiplier",
+
+ desc:"Get double the points when you Snap with other subscribers."
+
+},
+
+{
+
+ icon:"🖍️",
+
+ name:"Custom Chat Colors",
+
+ desc:"Pick the color your name appears as in Chats."
+
+},
+
+{
+
+ icon:"🕒",
+
+ name:"Story Timestamps",
+
+ desc:"See what time your friends viewed your Story."
+
+},
+
+{
+
+ icon:"🐶",
+
+ name:"Pets in Chat",
+
+ desc:"Show off your pet when you're present in Chat!"
+
+},
+
+{
+
+ icon:"🔔",
+
+ name:"Story View Notifications",
+
+ desc:"Get notified when a special someone views your Stories."
+
+},
+
+{
+
+ icon:"☎️",
+
+ name:"Custom Ringtone Sounds",
+
+ desc:"Set custom ringtones for your friends."
+
+},
+
+{
+
+ icon:"👤",
+
+ name:"Friends in Chat",
+
+ desc:"See when a friend is in the chat!"
+
+},
+
+{
+
+ icon:"⏪",
+
+ name:"Replay Your Own Snaps",
+
+ desc:"View Snaps you sent after you send them."
+
+},
+
+{
+
+ icon:"✨",
+
+ name:"AI Captions",
+
+ desc:"Generate fun AI captions for your Snaps automatically."
+
+}
+
+];
+
+const list = document.getElementById("featureList");
+
+features.forEach((item, index) => {
+
+  const card = document.createElement("div");
+
+  card.className = "feature" +
+
+    (item.updated ? " updated" : "");
+
+  card.innerHTML = `
+
+    <div class="icon">${item.icon}</div>
+
+    <div class="details">
+
+      <div class="name">
+
+        ${item.name}
+
+        ${item.updated ?
+
+          '<span class="updated-label">UPDATED</span>' : ''}
+
+      </div>
+
+      <div class="description">
+
+        ${item.desc}
+
+      </div>
+
+    </div>
+
+    ${item.arrow ?
+
+      '<div class="arrow">›</div>' : '' }
+
+  `;
+
+  list.appendChild(card);
+
+});
+
+function nextPage() {
+
+  alert("Next page");
+
+}
+
+</script>
+
+</body>
+
+</html>
 <!DOCTYPE html>
 
 <html lang="en">
